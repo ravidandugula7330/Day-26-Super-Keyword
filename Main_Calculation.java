@@ -1,0 +1,21 @@
+package com.codegnan.inheritance;
+
+import java.util.Scanner;
+
+public class Main_Calculation {
+
+	public static void main(String[] args) {
+		Scanner scanner=new Scanner(System.in);
+		int num1=scanner.nextInt();
+		int num2=scanner.nextInt();
+		
+		My_Calculation myCalculation=new My_Calculation(num1,num2);
+		int sum=myCalculation.addition();
+		int product=myCalculation.multiplication();
+		System.out.println(sum);
+		System.out.println(product);
+		scanner.close();
+		
+	}
+
+}
